@@ -304,9 +304,9 @@ market of three outcomes declined, a resolved
 token's outcome recorded, kept, heard and read back, both read tools
 answering what the pages show, and `store lake` numbering each row with no
 holes and keeping the outcome's one (`e2e/run.py` says each step).
-The custodian offers no currency, so core v27's stand-in platform
-(4574643) mints each token paying the venue's own payout, one pUSD on its
-CAIP-19 record (ruling 550), which the plugin's cash resolves to.
+The custodian offers no currency, so the harness's stand-in platform
+mints each token paying the venue's own payout, one pUSD on its CAIP-19
+record, which the plugin's cash resolves to.
 
     docker run --rm --entrypoint python -v "$PWD/e2e":/e2e:ro \
         -v "$PWD/recordings":/recordings polymarket:local /e2e/record.py TOKEN ...
